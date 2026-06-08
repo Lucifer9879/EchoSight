@@ -36,12 +36,31 @@
       "expo-dev-client",
       "expo-router",
       [
+        "react-native-vision-camera",
+        {
+          "cameraPermissionText": "EchoSight needs camera access to detect obstacles.",
+          "enableFrameProcessors": false,
+          "enableCodeScanner": false
+        }
+      ],
+      [
         "expo-splash-screen",
         {
           "backgroundColor": "#08080f",
           "android": {
             "image": "./assets/images/splash-icon.png",
             "imageWidth": 76
+          }
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 26,
+            "compileSdkVersion": 36,
+            "targetSdkVersion": 35,
+            "buildToolsVersion": "36.0.0"
           }
         }
       ]
